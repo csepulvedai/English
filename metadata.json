@@ -1,0 +1,7 @@
+{
+  "name": "EduSpeak AI: University English Lab",
+  "description": "An advanced English practice platform for university students featuring real-time academic role-play and conversational feedback powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
